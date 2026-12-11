@@ -62,7 +62,12 @@ export default function AcaraLokasiSection() {
           <div className="inline-block px-4 py-1 bg-[#f0c243] text-[#50060c] rounded-full text-xs font-bold uppercase tracking-wider mb-1">
             Resepsi Pernikahan & Aqiqah
           </div>
-          <h4 className="text-lg font-bold text-white font-serif">Kamis, 17 Desember 2026</h4>
+
+          <p className="text-sm font-serif italic text-[#ffd875] tracking-wide mt-2">
+            Aqiqah Putri Kami: <span className="font-bold not-italic text-white">Tasya Andriani</span>
+          </p>
+
+          <h4 className="text-lg font-bold text-white font-serif pt-1">Kamis, 17 Desember 2026</h4>
           <p className="text-xs text-[#ffd875] font-semibold">Pukul: 10.00 WIB - Selesai</p>
           <p className="text-xs text-gray-300 mt-1">
             Simpang Malako Panarian Kecamatan Gunung Talang
