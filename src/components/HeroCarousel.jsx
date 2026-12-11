@@ -7,8 +7,8 @@ import ornamenJawa from '../assets/MOTIF ORNAMEN JAWA.png';
 export default function HeroCarousel() {
   const slides = [
     { id: 1, img: fotoPrewed1, title: 'Windi & Iqbal' },
-    { id: 2, img: fotoPrewed3, title: 'AKAD : 18 Desember 2026' },
-    { id: 3, img: fotoPrewed2, title: 'RESEPSI : 19 Desember 2026' },
+    { id: 2, img: fotoPrewed3, title: 'AKAD : 16 Desember 2026' },
+    { id: 3, img: fotoPrewed2, title: 'RESEPSI : 17 Desember 2026' },
   ];
 
   const [currentSlide, setCurrentSlide] = useState(0);

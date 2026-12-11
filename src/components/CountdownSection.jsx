@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import ornamenJawa from '../assets/MOTIF ORNAMEN JAWA.png';
 
 export default function CountdownSection({ isAutoScrolling, onToggleAutoScroll }) {
-  const targetDate = new Date('2026-12-19T10:00:00+07:00').getTime();
+  const targetDate = new Date('2026-12-17T10:00:00+07:00').getTime();
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {

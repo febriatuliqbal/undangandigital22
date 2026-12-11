@@ -37,7 +37,7 @@ export default function AcaraLokasiSection() {
           <div className="inline-block px-4 py-1 bg-[#f0c243] text-[#50060c] rounded-full text-xs font-bold uppercase tracking-wider mb-1">
             Akad Nikah
           </div>
-          <h4 className="text-lg font-bold text-white font-serif">Jumat, 18 Desember 2026</h4>
+          <h4 className="text-lg font-bold text-white font-serif">Rabu, 16 Desember 2026</h4>
           <p className="text-xs text-[#ffd875] font-semibold">Pukul: 09.00 WIB - Selesai</p>
           <p className="text-xs text-gray-300 mt-1">
             Simpang Malako Panarian Kecamatan Gunung Talang
@@ -60,9 +60,9 @@ export default function AcaraLokasiSection() {
           className="scroll-animate opacity-0 translate-x-8 transition-all duration-700 ease-out bg-[#50060c]/90 border border-[#f0c243]/50 p-6 rounded-2xl text-center space-y-2 shadow-2xl backdrop-blur-sm relative z-10"
         >
           <div className="inline-block px-4 py-1 bg-[#f0c243] text-[#50060c] rounded-full text-xs font-bold uppercase tracking-wider mb-1">
-            Resepsi Pernikahan
+            Resepsi Pernikahan & Aqiqah
           </div>
-          <h4 className="text-lg font-bold text-white font-serif">Sabtu, 19 Desember 2026</h4>
+          <h4 className="text-lg font-bold text-white font-serif">Kamis, 17 Desember 2026</h4>
           <p className="text-xs text-[#ffd875] font-semibold">Pukul: 10.00 WIB - Selesai</p>
           <p className="text-xs text-gray-300 mt-1">
             Simpang Malako Panarian Kecamatan Gunung Talang
